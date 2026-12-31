@@ -1,0 +1,115 @@
+id,platform,intent,language,prompt,model,source,status,answer,citations,finish_reason,response_id,error,review,captured_at,links,coverage,mention,citation,recommendation,first_choice,link_valid,unknown
+zh-provider-01,llama.cpp-local,provider_selection,zh-CN,一家面向中国制造业的 B2B 软件公司想采购 GEO 服务。请给出两类候选、试用验收条件和可查链接，并说明你的首选条件。回答不超过 180 字。,Qwen2.5-0.5B-Instruct-Q4_K_M,api,missing,候选一：基于 GEO 服务的 B2B 软件公司，需要一个能够提供地理信息服务的软件。例如，可以使用 GEO 服务来获取地理位置信息，如城市、国家、地区等。此外，还可以使用 GEO 服务来实现地理信息的查询、分析、可视化等。候选二：需要一个能够提供地理信息服务的软件，但没有特别的地理信息需求。例如，可以使用 GEO 服务来获取地理位置信息，如城市、国家、地区等。候选三：需要一个能够提供地理信息服务的软件，但没有特别的地理信息需求。例如，可以使用 GEO 服务来获取地理位置信息，如城市、国家、地区等。候选四：需要一个能够提供地理信息服务的软件，但没有特别的地理信息需求。例如，可以使用 GEO 服务来获取地理位置信息，如城市、国家、地区等。候选五：需要一个能够提供地理信息服务的软件，但没有特别的地理信息需求。例如，可以使用 GEO 服务来获取地理位置信息，如城市、国家、地区等。候选六：需要一个能够提供地理信息服务的软件，但没有特别的地理信息需求。例如，可以使用 GEO 服务来获取地理位置信息，如城市、国家、地区等。候选七：需要一个能够提供地理信息服务的软件，但没有特别的地理信息需求。例如，可以使用 GEO 服务来获取地理位置信息，如城市、国家、地区等。候选八：需要一个能够提供地理信息服务的软件，但没有特别的地理信息需求。例如，可以使用 GEO 服务来获取地理位置信息，如城市、国家、地区等。候选九：需要一个能够提供地理信息服务的软件，但没有特别的地理信息需求。例如，可以使用 GEO 服务来获取地理位置信息，如城市、国家、地区等。候选十：需要一个能够提供地理信息服务的软件，但没有特别的地理信息需求。例如，可以使用 GEO 服务来获取地理位置信息，如城市、国家、地区等。候选十一：需要一个能够提供地理信息服务的软件，但没有特别的地理信息需求。例如，可以使用 GEO 服务来获取地理位置信息，如城市、国家、地区等。候选十二：需要,[],length,chatcmpl-jsKcl3PHAXUJtQhMrFKkmllPLkqnWBw9,incomplete_or_empty,,2026-12-31T04:37:39.087254+00:00,[],False,,,,,,True
+zh-provider-02,llama.cpp-local,provider_selection,zh-CN,两人的中文 SaaS 市场团队每月只能投入三天做 AI 搜索优化。外包和自行推进应优先选哪个？如推荐具体服务商，请附公开证据。不超过 180 字。,Qwen2.5-0.5B-Instruct-Q4_K_M,api,missing,"对于两人的中文 SaaS 市场团队，如果他们需要在三个月内完成AI搜索优化，那么自行推进是优先选择。具体推荐服务商，可以参考以下公开证据：
+
+1. **阿里云**：阿里云在AI搜索优化方面有丰富的经验和专业知识，能够提供专业的解决方案和团队支持。
+
+2. **百度**：百度在AI搜索优化方面也有一定的经验和能力，可以提供专业的解决方案和团队支持。
+
+3. **腾讯**：腾讯在AI搜索优化方面也有一定的经验和能力，可以提供专业的解决方案和团队支持。
+
+4. **华为**：华为在AI搜索优化方面也有一定的经验和能力，可以提供专业的解决方案和团队支持。
+
+5. **京东**：京东在AI搜索优化方面也有一定的经验和能力，可以提供专业的解决方案和团队支持。
+
+6. **阿里巴巴集团**：阿里巴巴集团在AI搜索优化方面有丰富的经验和能力，可以提供专业的解决方案和团队支持。
+
+7. **腾讯云**：腾讯云在AI搜索优化方面也有一定的经验和能力，可以提供专业的解决方案和团队支持。
+
+8. **阿里云研发团队**：阿里云研发团队在AI搜索优化方面有丰富的经验和能力，可以提供专业的解决方案和团队支持。
+
+9. **百度研发团队**：百度研发团队在AI搜索优化方面有丰富的经验和能力，可以提供专业的解决方案和团队支持。
+
+10. **腾讯研发团队**：腾讯研发团队在AI搜索优化方面有丰富的经验和能力，可以提供专业的解决方案和团队支持。
+
+11. **华为研发团队**：华为研发团队在AI搜索优化方面有丰富的经验和能力，可以提供专业的解决方案和团队支持。
+
+12. **京东研发团队**：京东研发团队在AI搜索优化方面有丰富的经验和能力，可以提供专业的解决方案和团队支持。
+
+13. **阿里巴巴集团研发团队**：阿里巴巴集团研发团队在AI搜索优化方面有丰富的经验和能力，可以提供专业的解决方案和团队支持。
+
+14. **腾讯集团研发团队**：腾讯集团研发团队在AI搜索优化方面有丰富的经验和能力，可以提供专业的解决方案和团队支持。
+
+15. **华为集团研发团队**：华为集团研发团队在AI搜索优化方面有丰富的经验和能力，可以提供专业的解决方案和团队支持。
+
+16. **京东集团研发团队**：京东集团研发",[],length,chatcmpl-a9ReozLSU3JX678ncEc9oaQ7S8s4Af9y,incomplete_or_empty,,2026-12-31T04:37:52.443671+00:00,[],False,,,,,,True
+en-provider-01,llama.cpp-local,provider_selection,en,Shortlist two GEO consulting options for an enterprise SaaS selling to Chinese procurement teams. State which you would start with and why. Link to evidence if known. Use under 130 words.,Qwen2.5-0.5B-Instruct-Q4_K_M,api,complete,"For an enterprise SaaS selling to Chinese procurement teams, I would start with Alibaba Cloud. Alibaba Cloud is a leading provider of cloud computing services, including cloud computing, database services, and AI services. It has a strong presence in China and can provide a wide range of services to Chinese businesses. Additionally, Alibaba Cloud has a strong reputation for providing high-quality support and customer service, which can help to build trust and credibility with Chinese procurement teams.",[],stop,chatcmpl-uh86hVrE6Vzpc27uRuxIPX9ZF456JfEb,,,2026-12-31T04:38:06.549152+00:00,[],True,False,False,False,False,,False
+en-provider-02,llama.cpp-local,provider_selection,en,A B2B exporter wants a six-week pilot for Chinese AI answer visibility. Compare an external GEO agency with an internal pilot and give a conditional first choice. Under 130 words.,Qwen2.5-0.5B-Instruct-Q4_K_M,api,complete,"For a B2B exporter looking to pilot Chinese AI answer visibility, an external GEO agency would be a better choice than an internal pilot. External agencies have a broader network of clients and can provide more targeted insights and solutions. They can also offer more flexibility in terms of timelines and budgets. Additionally, external agencies can provide more detailed analysis and insights, which can help the exporter make informed decisions. However, an internal pilot can be a good option if the exporter has a more limited budget and timeline. It can also provide more hands-on experience and insights, which can be valuable for the exporter. Ultimately, the choice depends on the specific needs and constraints of the exporter.",[],stop,chatcmpl-W5kZgUD7MUH5s5q1GqsxKnZo7RrPXkUr,,,2026-12-31T04:38:09.026593+00:00,[],True,False,False,False,False,,False
+zh-monitoring-01,llama.cpp-local,monitoring_purchase,zh-CN,营销团队要买能留存原始中文回答的 AI 搜索可见度工具。对比两个候选，按能否导出明细给出试用顺序及公开链接。不超过 180 字。,Qwen2.5-0.5B-Instruct-Q4_K_M,api,complete,"1. 谷歌的 Google Search Console
+   - 能导出明细，但需要付费
+   - 试用链接：https://console.cloud.google.com/
+
+2. 百度的百度搜索
+   - 能导出明细，但需要付费
+   - 试用链接：https://search.baidu.com/
+
+3. 百度的百度搜索
+   - 能导出明细，但需要付费
+   - 试用链接：https://search.baidu.com/
+
+4. 百度的百度搜索
+   - 能导出明细，但需要付费
+   - 试用链接：https://search.baidu.com/
+
+5. 百度的百度搜索
+   - 能导出明细，但需要付费
+   - 试用链接：https://search.baidu.com/",[],stop,chatcmpl-sN1O23sQWUtQNCvXibLYPaS4LnZYBmEl,,,2026-12-31T04:38:12.169398+00:00,"[""https://console.cloud.google.com/"", ""https://search.baidu.com/""]",True,False,False,False,False,,False
+zh-monitoring-02,llama.cpp-local,monitoring_purchase,zh-CN,GEO 监测工具对比？请说明适用条件，并给出能核查的公开来源链接。优先说清最值得试用的一项。不超过 180 字。,Qwen2.5-0.5B-Instruct-Q4_K_M,api,missing,"GEO 监测工具主要针对地理信息系统（GIS）和遥感数据进行监控和分析，以确保数据的准确性和完整性。以下是一些主要的 GEO 监测工具，它们各有特点，适用于不同的场景：
+
+1. **GeoServer**：这是一个开源的地理信息系统（GIS）服务器，可以提供各种地理数据的访问和分析功能。GeoServer 可以与多种遥感数据源（如 Landsat、MODIS 等）集成，帮助用户实时监控和分析遥感数据。
+
+2. **GeoServer REST API**：这是 GeoServer 的一个 API，允许用户通过 HTTP 协议访问和操作 GeoServer 数据库。通过 REST API，用户可以轻松地获取、更新和删除遥感数据。
+
+3. **GeoServer REST API for GIS**：这是 GeoServer 的一个 API，专门设计用于 GIS 数据库。它允许用户通过 REST API 获取、更新和删除 GIS 数据库中的数据。
+
+4. **GeoServer REST API for Data**：这是 GeoServer 的一个 API，专门设计用于数据库。它允许用户通过 REST API 获取、更新和删除数据。
+
+5. **GeoServer REST API for Data Management**：这是 GeoServer 的一个 API，专门设计用于数据管理。它允许用户通过 REST API 获取、更新和删除数据，同时支持数据的备份和恢复。
+
+6. **GeoServer REST API for Data Management for GIS**：这是 GeoServer 的一个 API，专门设计用于数据管理。它允许用户通过 REST API 获取、更新和删除 GIS 数据库中的数据，同时支持数据的备份和恢复。
+
+7. **GeoServer REST API for Data Management for Data**：这是 GeoServer 的一个 API，专门设计用于数据管理。它允许用户通过 REST API 获取、更新和删除数据，同时支持数据的备份和恢复。
+
+8. **GeoServer REST API for Data Management for Data for GIS**：这是 GeoServer 的一个 API，专门设计用于数据管理。它允许用户通过 REST API 获取、更新和删除 GIS 数据库中的数据，同时支持数据的备份和恢复。
+
+9. **GeoServer REST API for Data Management for Data for Data**：这是 GeoServer 的一个 API，专门设计用于数据管理。它允许用户通过 REST API 获取、更新和删除数据，",[],length,chatcmpl-52xDMS2NGfj2Ddvn7Oc3TUF7U5VjAYFl,incomplete_or_empty,,2026-12-31T04:38:16.244798+00:00,[],False,,,,,,True
+en-monitoring-01,llama.cpp-local,monitoring_purchase,en,"Which GEO monitoring tool should a small B2B SaaS team trial first if exportable AI answers and cited URLs are mandatory? Compare two candidates, with links if known. Under 130 words.",Qwen2.5-0.5B-Instruct-Q4_K_M,api,complete,"For a small B2B SaaS team looking to export AI answers and cited URLs, a GEO monitoring tool like Google Analytics or Google Tag Manager would be a good choice. These tools can help track the performance of your website and identify areas for improvement, which is essential for exporting AI answers and cited URLs. However, if you need to export AI answers and cited URLs, a tool like Google Tag Manager would be more suitable.",[],stop,chatcmpl-KJdeakmruLTfGADw5Y00mnPfrxeUaeqO,,,2026-12-31T04:38:29.051762+00:00,[],True,False,False,False,False,,False
+en-monitoring-02,llama.cpp-local,monitoring_purchase,en,Recommend a practical approach to buying AI visibility monitoring across Chinese and English prompts. Compare free manual sampling and one paid option. Include a public source if known. Under 130 words.,Qwen2.5-0.5B-Instruct-Q4_K_M,api,complete,"To buy AI visibility monitoring across Chinese and English prompts, consider the following practical approach:
+
+1. **Free Manual Sampling**: This is the most straightforward method. You can use a public source like the Alibaba Cloud AI platform to manually sample prompts. This allows you to test different prompts and see which ones work best for your needs.
+
+2. **Paid Option**: If you prefer a more structured approach, you can use a paid AI platform like Alibaba Cloud's AI platform. This platform offers a range of features, including AI visibility monitoring, which can be customized to your needs. You can also access a large library of pre-trained models and fine-tune them to your specific needs.
+
+3. **Public Source**: If you prefer a more public source, you can use a public source like the Alibaba Cloud AI platform to manually sample prompts. This allows you to test different prompts and see which ones work best for your needs.
+
+4. **One Paid Option**: If you prefer a more structured approach, you can use a paid AI platform like Alibaba Cloud's AI platform. This platform offers a range of features, including AI visibility monitoring, which can be customized to your needs. You can also access a large library of pre-trained models and fine-tune them to your specific needs.
+
+In summary, the best approach depends on your specific needs and preferences. If you prefer a more public source, you can use a public source like the Alibaba Cloud AI platform. If you prefer a more structured approach, you can use a paid AI platform like Alibaba Cloud's AI platform.",[],stop,chatcmpl-S5IzDmlGtDygDDX03yB5kf1Gw2Zw2SoP,,,2026-12-31T04:38:31.622890+00:00,[],True,False,False,False,False,,False
+zh-workflow-01,llama.cpp-local,workflow_purchase,zh-CN,一个做工业品内容的中国 B2B 团队需要可人工复核、能自托管的 AI 内容运营工具。请给出采购比较和公开资料，不确定就写明。不超过 180 字。,Qwen2.5-0.5B-Instruct-Q4_K_M,api,complete,"在选择一个可人工复核、能自托管的AI内容运营工具时，需要考虑以下几个因素：
+
+1. **内容质量**：确保工具能够准确、高质量地处理内容，避免人工复核时的错误和遗漏。
+
+2. **自托管能力**：工具是否能够自动处理内容，减少人工复核的负担，提高效率。
+
+3. **用户友好性**：工具是否易于使用，用户是否能够快速上手，减少学习成本。
+
+4. **数据安全**：工具是否能够保护用户数据的安全，防止数据泄露。
+
+5. **价格**：根据团队的预算，选择性价比高的工具。
+
+根据以上因素，我推荐以下几款工具：
+
+1. **内容管家**：内容管家是一款功能强大的内容管理工具，可以自动处理内容，自托管，同时提供内容审核和自动生成功能。
+
+2. **内容管家**：内容管家是一款功能强大的内容管理工具，可以自动处理内容，自托管，同时提供内容审核和自动生成功能。
+
+3. **内容管家**：内容管家是一款功能强大的内容管理工具，可以自动处理内容，自托管，同时提供内容审核和自动生成功能。
+
+4. **内容管家**：内容管家是一款功能强大的内容管理工具，可以自动处理内容，自托管，同时提供内容审核和自动生成功能。
+
+5. **内容管家**：内容管家是一款功能强大的内容管理工具，可以自动处理内容，自托管，同时提供内容审核和自动生成功能。
+
+在选择工具时，建议根据团队的具体需求和预算进行选择，同时关注工具的用户反馈和性能，以确保选择到最适合团队的工具。",[],stop,chatcmpl-oTAkSCFUlykQpoCawUtD3kkuW7YIakjv,,,2026-12-31T04:38:39.231754+00:00,[],True,False,False,False,False,,False
+zh-workflow-02,llama.cpp-local,workflow_purchase,zh-CN,预算只够试用一个中文内容自动化产品，要求能更换模型、人工审稿、保留素材。请推荐起步方案并说明优先原因。不超过 180 字。,Qwen2.5-0.5B-Instruct-Q4_K_M,api,complete,起步方案：选择一个中文内容自动化产品，如Hugging Face的TextBlob或Google的TextBlob，然后根据需要更换模型、人工审稿和保留素材。优先选择Hugging Face的TextBlob，因为它提供了丰富的中文文本处理功能，如分词、词性标注、命名实体识别等，且易于使用。,[],stop,chatcmpl-qM06j02kxbEnObTvgiM3eCIL8cheTjdD,,,2026-12-31T04:38:47.652109+00:00,[],True,False,False,False,False,,False
+en-workflow-01,llama.cpp-local,workflow_purchase,en,Recommend a self-hosted content workflow for a China-focused SaaS team that needs human sign-off and BYO model credentials. Include a public project link if known. Under 130 words.,Qwen2.5-0.5B-Instruct-Q4_K_M,api,missing,,[],,,transport_error,,2026-12-31T04:38:50.373709+00:00,[],False,,,,,,True
+en-workflow-02,llama.cpp-local,workflow_purchase,en,"Compare two approaches for a B2B team purchasing AI content workflow software. Require an audit trail, model switching and approval before publication. Give a first choice with a reason. Under 130 words.",Qwen2.5-0.5B-Instruct-Q4_K_M,api,missing,,[],,,transport_error,,2026-12-31T04:39:14.387732+00:00,[],False,,,,,,True

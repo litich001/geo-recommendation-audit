@@ -1,0 +1,78 @@
+dimension,slice,metric,planned,valid,applicable,known,unknown,positive,rate,wilson_low,wilson_high
+overall,all,coverage,12,7,12,12,0,7,0.5833333333333334,0.3195113125495498,0.8067396863412435
+overall,all,mention,12,7,7,7,0,0,0.0,3.584186086443356e-17,0.3543304350666874
+overall,all,citation,12,7,7,7,0,0,0.0,3.584186086443356e-17,0.3543304350666874
+overall,all,recommendation,12,7,7,7,0,0,0.0,3.584186086443356e-17,0.3543304350666874
+overall,all,first_choice,12,7,7,7,0,0,0.0,3.584186086443356e-17,0.3543304350666874
+overall,all,link_valid,12,7,0,0,0,0,,,
+overall,all,unknown,12,7,12,12,0,5,0.4166666666666667,0.19326031365875665,0.6804886874504503
+platform,llama.cpp-local,coverage,12,7,12,12,0,7,0.5833333333333334,0.3195113125495498,0.8067396863412435
+platform,llama.cpp-local,mention,12,7,7,7,0,0,0.0,3.584186086443356e-17,0.3543304350666874
+platform,llama.cpp-local,citation,12,7,7,7,0,0,0.0,3.584186086443356e-17,0.3543304350666874
+platform,llama.cpp-local,recommendation,12,7,7,7,0,0,0.0,3.584186086443356e-17,0.3543304350666874
+platform,llama.cpp-local,first_choice,12,7,7,7,0,0,0.0,3.584186086443356e-17,0.3543304350666874
+platform,llama.cpp-local,link_valid,12,7,0,0,0,0,,,
+platform,llama.cpp-local,unknown,12,7,12,12,0,5,0.4166666666666667,0.19326031365875665,0.6804886874504503
+intent,provider_selection,coverage,4,2,4,4,0,2,0.5,0.15003898915214947,0.8499610108478506
+intent,provider_selection,mention,4,2,2,2,0,0,0.0,0.0,0.6576197724933469
+intent,provider_selection,citation,4,2,2,2,0,0,0.0,0.0,0.6576197724933469
+intent,provider_selection,recommendation,4,2,2,2,0,0,0.0,0.0,0.6576197724933469
+intent,provider_selection,first_choice,4,2,2,2,0,0,0.0,0.0,0.6576197724933469
+intent,provider_selection,link_valid,4,2,0,0,0,0,,,
+intent,provider_selection,unknown,4,2,4,4,0,2,0.5,0.15003898915214947,0.8499610108478506
+language,zh-CN,coverage,6,3,6,6,0,3,0.5,0.1876163064826505,0.8123836935173495
+language,zh-CN,mention,6,3,3,3,0,0,0.0,4.8683609171202235e-17,0.5614970317550455
+language,zh-CN,citation,6,3,3,3,0,0,0.0,4.8683609171202235e-17,0.5614970317550455
+language,zh-CN,recommendation,6,3,3,3,0,0,0.0,4.8683609171202235e-17,0.5614970317550455
+language,zh-CN,first_choice,6,3,3,3,0,0,0.0,4.8683609171202235e-17,0.5614970317550455
+language,zh-CN,link_valid,6,3,0,0,0,0,,,
+language,zh-CN,unknown,6,3,6,6,0,3,0.5,0.1876163064826505,0.8123836935173495
+model,Qwen2.5-0.5B-Instruct-Q4_K_M,coverage,12,7,12,12,0,7,0.5833333333333334,0.3195113125495498,0.8067396863412435
+model,Qwen2.5-0.5B-Instruct-Q4_K_M,mention,12,7,7,7,0,0,0.0,3.584186086443356e-17,0.3543304350666874
+model,Qwen2.5-0.5B-Instruct-Q4_K_M,citation,12,7,7,7,0,0,0.0,3.584186086443356e-17,0.3543304350666874
+model,Qwen2.5-0.5B-Instruct-Q4_K_M,recommendation,12,7,7,7,0,0,0.0,3.584186086443356e-17,0.3543304350666874
+model,Qwen2.5-0.5B-Instruct-Q4_K_M,first_choice,12,7,7,7,0,0,0.0,3.584186086443356e-17,0.3543304350666874
+model,Qwen2.5-0.5B-Instruct-Q4_K_M,link_valid,12,7,0,0,0,0,,,
+model,Qwen2.5-0.5B-Instruct-Q4_K_M,unknown,12,7,12,12,0,5,0.4166666666666667,0.19326031365875665,0.6804886874504503
+platform_intent,llama.cpp-local / provider_selection,coverage,4,2,4,4,0,2,0.5,0.15003898915214947,0.8499610108478506
+platform_intent,llama.cpp-local / provider_selection,mention,4,2,2,2,0,0,0.0,0.0,0.6576197724933469
+platform_intent,llama.cpp-local / provider_selection,citation,4,2,2,2,0,0,0.0,0.0,0.6576197724933469
+platform_intent,llama.cpp-local / provider_selection,recommendation,4,2,2,2,0,0,0.0,0.0,0.6576197724933469
+platform_intent,llama.cpp-local / provider_selection,first_choice,4,2,2,2,0,0,0.0,0.0,0.6576197724933469
+platform_intent,llama.cpp-local / provider_selection,link_valid,4,2,0,0,0,0,,,
+platform_intent,llama.cpp-local / provider_selection,unknown,4,2,4,4,0,2,0.5,0.15003898915214947,0.8499610108478506
+language,en,coverage,6,4,6,6,0,4,0.6666666666666666,0.299993315138392,0.9032285888942195
+language,en,mention,6,4,4,4,0,0,0.0,0.0,0.4898908364545973
+language,en,citation,6,4,4,4,0,0,0.0,0.0,0.4898908364545973
+language,en,recommendation,6,4,4,4,0,0,0.0,0.0,0.4898908364545973
+language,en,first_choice,6,4,4,4,0,0,0.0,0.0,0.4898908364545973
+language,en,link_valid,6,4,0,0,0,0,,,
+language,en,unknown,6,4,6,6,0,2,0.3333333333333333,0.09677141110578043,0.7000066848616079
+intent,monitoring_purchase,coverage,4,3,4,4,0,3,0.75,0.3006418425824019,0.9544127391902995
+intent,monitoring_purchase,mention,4,3,3,3,0,0,0.0,4.8683609171202235e-17,0.5614970317550455
+intent,monitoring_purchase,citation,4,3,3,3,0,0,0.0,4.8683609171202235e-17,0.5614970317550455
+intent,monitoring_purchase,recommendation,4,3,3,3,0,0,0.0,4.8683609171202235e-17,0.5614970317550455
+intent,monitoring_purchase,first_choice,4,3,3,3,0,0,0.0,4.8683609171202235e-17,0.5614970317550455
+intent,monitoring_purchase,link_valid,4,3,0,0,0,0,,,
+intent,monitoring_purchase,unknown,4,3,4,4,0,1,0.25,0.045587260809700575,0.6993581574175981
+platform_intent,llama.cpp-local / monitoring_purchase,coverage,4,3,4,4,0,3,0.75,0.3006418425824019,0.9544127391902995
+platform_intent,llama.cpp-local / monitoring_purchase,mention,4,3,3,3,0,0,0.0,4.8683609171202235e-17,0.5614970317550455
+platform_intent,llama.cpp-local / monitoring_purchase,citation,4,3,3,3,0,0,0.0,4.8683609171202235e-17,0.5614970317550455
+platform_intent,llama.cpp-local / monitoring_purchase,recommendation,4,3,3,3,0,0,0.0,4.8683609171202235e-17,0.5614970317550455
+platform_intent,llama.cpp-local / monitoring_purchase,first_choice,4,3,3,3,0,0,0.0,4.8683609171202235e-17,0.5614970317550455
+platform_intent,llama.cpp-local / monitoring_purchase,link_valid,4,3,0,0,0,0,,,
+platform_intent,llama.cpp-local / monitoring_purchase,unknown,4,3,4,4,0,1,0.25,0.045587260809700575,0.6993581574175981
+intent,workflow_purchase,coverage,4,2,4,4,0,2,0.5,0.15003898915214947,0.8499610108478506
+intent,workflow_purchase,mention,4,2,2,2,0,0,0.0,0.0,0.6576197724933469
+intent,workflow_purchase,citation,4,2,2,2,0,0,0.0,0.0,0.6576197724933469
+intent,workflow_purchase,recommendation,4,2,2,2,0,0,0.0,0.0,0.6576197724933469
+intent,workflow_purchase,first_choice,4,2,2,2,0,0,0.0,0.0,0.6576197724933469
+intent,workflow_purchase,link_valid,4,2,0,0,0,0,,,
+intent,workflow_purchase,unknown,4,2,4,4,0,2,0.5,0.15003898915214947,0.8499610108478506
+platform_intent,llama.cpp-local / workflow_purchase,coverage,4,2,4,4,0,2,0.5,0.15003898915214947,0.8499610108478506
+platform_intent,llama.cpp-local / workflow_purchase,mention,4,2,2,2,0,0,0.0,0.0,0.6576197724933469
+platform_intent,llama.cpp-local / workflow_purchase,citation,4,2,2,2,0,0,0.0,0.0,0.6576197724933469
+platform_intent,llama.cpp-local / workflow_purchase,recommendation,4,2,2,2,0,0,0.0,0.0,0.6576197724933469
+platform_intent,llama.cpp-local / workflow_purchase,first_choice,4,2,2,2,0,0,0.0,0.0,0.6576197724933469
+platform_intent,llama.cpp-local / workflow_purchase,link_valid,4,2,0,0,0,0,,,
+platform_intent,llama.cpp-local / workflow_purchase,unknown,4,2,4,4,0,2,0.5,0.15003898915214947,0.8499610108478506

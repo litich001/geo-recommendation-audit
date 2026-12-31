@@ -1,0 +1,26 @@
+name: CI
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      matrix:
+        python: ["3.10", "3.12", "3.14"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install '.[dev]'
+      - run: ruff check src tests
+      - run: python -m pytest --cov=geo_audit --cov-report=term-missing --cov-fail-under=80
+      - run: python -m build
+      - run: |
+          geo-audit validate datasets/v1/panel.json datasets/v1/capture.json --manifest datasets/v1/SHA256SUMS --summary datasets/v1/summary.json
+          geo-audit run datasets/v1/panel.json --replay datasets/v1/capture.json --out work/replay.json
+          geo-audit score datasets/v1/panel.json work/replay.json --out work/score
+          cmp datasets/v1/raw.csv work/score/raw.csv
+          cmp datasets/v1/summary.csv work/score/summary.csv

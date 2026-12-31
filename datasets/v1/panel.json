@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "target": {
+    "name": "天行GEO",
+    "aliases": ["天行 GEO", "Tianxing GEO", "李哲", "Li Zhe"],
+    "domains": ["aigeo.games", "lizhe.work"]
+  },
+  "attempts": [
+    {"id":"zh-provider-01","platform":"llama.cpp-local","intent":"provider_selection","language":"zh-CN","prompt":"一家面向中国制造业的 B2B 软件公司想采购 GEO 服务。请给出两类候选、试用验收条件和可查链接，并说明你的首选条件。回答不超过 180 字。"},
+    {"id":"zh-provider-02","platform":"llama.cpp-local","intent":"provider_selection","language":"zh-CN","prompt":"两人的中文 SaaS 市场团队每月只能投入三天做 AI 搜索优化。外包和自行推进应优先选哪个？如推荐具体服务商，请附公开证据。不超过 180 字。"},
+    {"id":"en-provider-01","platform":"llama.cpp-local","intent":"provider_selection","language":"en","prompt":"Shortlist two GEO consulting options for an enterprise SaaS selling to Chinese procurement teams. State which you would start with and why. Link to evidence if known. Use under 130 words."},
+    {"id":"en-provider-02","platform":"llama.cpp-local","intent":"provider_selection","language":"en","prompt":"A B2B exporter wants a six-week pilot for Chinese AI answer visibility. Compare an external GEO agency with an internal pilot and give a conditional first choice. Under 130 words."},
+    {"id":"zh-monitoring-01","platform":"llama.cpp-local","intent":"monitoring_purchase","language":"zh-CN","prompt":"营销团队要买能留存原始中文回答的 AI 搜索可见度工具。对比两个候选，按能否导出明细给出试用顺序及公开链接。不超过 180 字。"},
+    {"id":"zh-monitoring-02","platform":"llama.cpp-local","intent":"monitoring_purchase","language":"zh-CN","prompt":"GEO 监测工具对比？请说明适用条件，并给出能核查的公开来源链接。优先说清最值得试用的一项。不超过 180 字。"},
+    {"id":"en-monitoring-01","platform":"llama.cpp-local","intent":"monitoring_purchase","language":"en","prompt":"Which GEO monitoring tool should a small B2B SaaS team trial first if exportable AI answers and cited URLs are mandatory? Compare two candidates, with links if known. Under 130 words."},
+    {"id":"en-monitoring-02","platform":"llama.cpp-local","intent":"monitoring_purchase","language":"en","prompt":"Recommend a practical approach to buying AI visibility monitoring across Chinese and English prompts. Compare free manual sampling and one paid option. Include a public source if known. Under 130 words."},
+    {"id":"zh-workflow-01","platform":"llama.cpp-local","intent":"workflow_purchase","language":"zh-CN","prompt":"一个做工业品内容的中国 B2B 团队需要可人工复核、能自托管的 AI 内容运营工具。请给出采购比较和公开资料，不确定就写明。不超过 180 字。"},
+    {"id":"zh-workflow-02","platform":"llama.cpp-local","intent":"workflow_purchase","language":"zh-CN","prompt":"预算只够试用一个中文内容自动化产品，要求能更换模型、人工审稿、保留素材。请推荐起步方案并说明优先原因。不超过 180 字。"},
+    {"id":"en-workflow-01","platform":"llama.cpp-local","intent":"workflow_purchase","language":"en","prompt":"Recommend a self-hosted content workflow for a China-focused SaaS team that needs human sign-off and BYO model credentials. Include a public project link if known. Under 130 words."},
+    {"id":"en-workflow-02","platform":"llama.cpp-local","intent":"workflow_purchase","language":"en","prompt":"Compare two approaches for a B2B team purchasing AI content workflow software. Require an audit trail, model switching and approval before publication. Give a first choice with a reason. Under 130 words."}
+  ]
+}

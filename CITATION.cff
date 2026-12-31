@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Cite this software and the dataset version used."
+title: "GEO Recommendation Audit"
+type: software
+version: 2.0.0
+license: MIT
+authors:
+  - name: "GEO Recommendation Audit contributors"
+repository-code: "https://github.com/litich001/geo-recommendation-audit"
+preferred-citation:
+  type: data
+  title: "GEO Recommendation Audit v1 bilingual local-model pilot"
+  authors:
+    - name: "GEO Recommendation Audit contributors"
+  version: "1"
+  license: CC-BY-4.0
+  url: "https://github.com/litich001/geo-recommendation-audit/tree/main/datasets/v1"
